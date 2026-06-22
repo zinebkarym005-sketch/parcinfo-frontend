@@ -1,0 +1,75 @@
+.avis-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  height: 100%;
+}
+
+.avis-panel h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.avis-erreur {
+  color: var(--color-danger);
+  font-size: 0.85rem;
+}
+
+.avis-empty {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.avis-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.avis-item {
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.avis-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.avis-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.avis-item-top strong {
+  font-size: 0.88rem;
+}
+
+.avis-etoiles {
+  display: flex;
+  gap: 1px;
+  flex-shrink: 0;
+}
+
+.avis-commentaire {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.3rem;
+  line-height: 1.4;
+}
+
+.avis-auteur {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
